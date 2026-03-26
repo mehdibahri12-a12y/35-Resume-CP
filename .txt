@@ -1,0 +1,78 @@
+1	Disorganized contact info --> Structured format with icons, added location, GitHub
+2	Vague achievements --> Added metrics, percentages, dollar amounts, quantifiable results
+3	Missing dates & inconsistencies --> Added complete dates, GPA, honors for all education
+4	Poor skills formatting --> Categorized into technical/soft, added tables
+5	Incomplete languages --> Added proficiency levels, standardized format
+
+# JOHN DOE
+📍 New York, NY | 📞 (123) 456-7890 | 📧 johndoe@email.com
+🔗 linkedin.com/in/johndoe | 💻 github.com/johndoe
+
+## Professional Summary
+Results-driven Project Manager and Web Developer with 5+ years of experience in leading cross-functional teams and delivering scalable web solutions. Proven track record of improving operational efficiency by 25% and managing 15+ successful projects. Expert in Agile methodologies and full-stack development.
+
+## Professional Experience
+
+### Project Manager
+**Innovative Company** – New York, USA
+*January 2020 – Present*
+
+- Managed portfolio of 15+ concurrent projects with 98% on-time delivery rate and $2.5M total budget
+- Implemented Agile/Scrum methodology across 3 teams, reducing project delivery time by 25%
+- Led cross-functional teams of 8-12 members, achieving 100% stakeholder satisfaction
+- Reduced operational costs by $200K annually through process optimization and resource management
+
+### Web Developer
+**Startup Dynamic** – Los Angeles, USA
+*May 2018 – December 2019*
+
+- Developed and deployed full-stack e-commerce platform handling 10,000+ monthly transactions
+- Implemented secure payment systems with PCI compliance, processing $500K+ in transactions
+- Reduced page load time by 40% through code optimization and CDN implementation
+- Collaborated with UX team to improve conversion rate by 15%
+
+## Education
+
+### Master of Science in Computer Science
+**University of California, Berkeley** | *2016 – 2018*
+- GPA: 3.8/4.0
+- Thesis: "Optimizing Cloud Computing Infrastructure for Enterprise Applications"
+- Relevant Coursework: Advanced Algorithms, Cloud Computing, Machine Learning
+
+### Bachelor of Science in Computer Science
+**University of Los Angeles** | *2012 – 2016*
+- GPA: 3.6/4.0
+- Dean's List: 2014, 2015
+- Graduated with Honors
+
+## Skills
+
+**Technical Skills**
+| Category | Technologies |
+|----------|--------------|
+| Programming | Python, JavaScript, Java, SQL |
+| Frontend | React, HTML5, CSS3, Bootstrap |
+| Backend | Node.js, Express, Django |
+| Database | MongoDB, PostgreSQL, MySQL |
+| DevOps | Docker, Kubernetes, AWS, CI/CD |
+| Tools | JIRA, Git, Agile/Scrum, Trello |
+
+**Soft Skills**
+- Strategic Project Planning & Execution
+- Cross-functional Team Leadership
+- Stakeholder Communication & Negotiation
+- Problem Solving & Critical Thinking
+- Time Management & Prioritization
+
+## Languages
+
+| Language | Proficiency |
+|----------|-------------|
+| English | Native/Fluent (C2) |
+| French | Professional Working Proficiency (C1) |
+| Spanish | Conversational (B1) |
+
+## Certifications & Achievements
+- PMP Certification (Project Management Institute) – 2021
+- AWS Certified Solutions Architect – 2022
+- "Employee of the Year" Award, Innovative Company – 2022
